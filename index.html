@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeStart — бесплатные курсы по IT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Code<span>Start</span></a>
+      <nav class="nav" id="nav">
+        <a href="#courses">Курсы</a>
+        <a href="#about">О сайте</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="auth-area" id="authArea">
+        <button class="btn btn--small btn--accent" id="loginBtn">Войти</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <span class="badge">Полностью бесплатно</span>
+      <h1>IT-профессии <span class="accent">без воды</span></h1>
+      <p class="hero__sub">16 направлений. Все курсы бесплатны, все уроки открыты.</p>
+      <div class="hero__actions">
+        <a href="#courses" class="btn btn--accent">Выбрать курс</a>
+        <a href="#about" class="btn btn--ghost">Зачем этот сайт</a>
+      </div>
+      <ul class="hero__facts">
+        <li><strong>16</strong>курсов</li>
+        <li><strong>0 ₽</strong>всегда</li>
+        <li><strong>0</strong>опыта нужно</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">Зачем этот сайт</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Основа без воды</h3>
+          <p>Здесь нет курсов на 100 часов. Каждый курс — короткие уроки с базой, практикой и первым результатом.</p>
+        </div>
+        <div class="about-card">
+          <h3>Бесплатно и навсегда</h3>
+          <p>Все курсы доступны без оплаты и подписок. Первый шаг в IT должен быть доступен каждому.</p>
+        </div>
+        <div class="about-card">
+          <h3>Для тех, кто начинает</h3>
+          <p>Для новичков, которые хотят войти в IT, но не знают, с чего начать.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="courses" id="courses">
+    <div class="container">
+      <h2 class="section-title">Курсы</h2>
+      <p class="section-sub">16 направлений. Выбери своё.</p>
+      <div class="course-grid">
+        <article class="course-card"><div class="course-card__icon">QA</div><h3>Тестировщик (QA)</h3><p class="course-card__desc">Ручное тестирование, баг-репорты, чек-листы.</p><div class="course-card__footer"><a href="#course-qa" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">SA</div><h3>Системный администратор</h3><p class="course-card__desc">Linux, сети, безопасность.</p><div class="course-card__footer"><a href="#course-sysadmin" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">FE</div><h3>Веб-разработчик (Frontend)</h3><p class="course-card__desc">HTML, CSS, JavaScript.</p><div class="course-card__footer"><a href="#course-web" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">DA</div><h3>Аналитик данных</h3><p class="course-card__desc">SQL, Excel, визуализация.</p><div class="course-card__footer"><a href="#course-analyst" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">FS</div><h3>Fullstack-разработчик</h3><p class="course-card__desc">Frontend + Backend.</p><div class="course-card__footer"><a href="#course-fullstack" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">BE</div><h3>Backend-разработчик</h3><p class="course-card__desc">Серверная логика, базы данных, API.</p><div class="course-card__footer"><a href="#course-backend" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">DO</div><h3>DevOps-инженер</h3><p class="course-card__desc">Docker, CI/CD, облака.</p><div class="course-card__footer"><a href="#course-devops" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">MO</div><h3>Мобильный разработчик</h3><p class="course-card__desc">Kotlin, Swift, Flutter.</p><div class="course-card__footer"><a href="#course-mobile" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">DS</div><h3>Data Scientist</h3><p class="course-card__desc">Python, ML, статистика.</p><div class="course-card__footer"><a href="#course-datascience" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">PY</div><h3>Python-разработчик</h3><p class="course-card__desc">Бэкенд, автоматизация, анализ.</p><div class="course-card__footer"><a href="#course-python" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">GD</div><h3>GameDev</h3><p class="course-card__desc">Unity, C#, геймдизайн.</p><div class="course-card__footer"><a href="#course-gamedev" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">UX</div><h3>UX/UI-дизайнер</h3><p class="course-card__desc">Figma, прототипы, дизайн.</p><div class="course-card__footer"><a href="#course-uxui" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">1C</div><h3>1С-программист</h3><p class="course-card__desc">Автоматизация бизнеса.</p><div class="course-card__footer"><a href="#course-1c" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">AT</div><h3>Инженер по автотестам</h3><p class="course-card__desc">Selenium, Python, CI.</p><div class="course-card__footer"><a href="#course-autotests" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">PM</div><h3>Продуктовый менеджер</h3><p class="course-card__desc">Управление продуктом.</p><div class="course-card__footer"><a href="#course-pm" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+        <article class="course-card"><div class="course-card__icon">TW</div><h3>Технический писатель</h3><p class="course-card__desc">Документация и API-описания.</p><div class="course-card__footer"><a href="#course-techwriter" class="btn btn--accent btn--full">Открыть курс</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="course" id="course-qa">
+    <div class="container">
+      <h2 class="section-title">Курс «Тестировщик (QA)»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="qa">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="qa">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-qa" style="display:none;"><h3>Кто это</h3><p>Проверяет, что продукт работает так, как задумано. Находит баги до клиента.</p><p><strong>Зарплата:</strong> 60 000 – 200 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-qa"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-sysadmin">
+    <div class="container">
+      <h2 class="section-title">Курс «Системный администратор»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="sysadmin">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="sysadmin">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-sysadmin" style="display:none;"><h3>Кто это</h3><p>Следит, чтобы серверы работали, а данные не терялись.</p><p><strong>Зарплата:</strong> 50 000 – 180 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-sysadmin"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-web">
+    <div class="container">
+      <h2 class="section-title">Курс «Веб-разработчик (Frontend)»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="web">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="web">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-web" style="display:none;"><h3>Кто это</h3><p>Создаёт интерфейсы: кнопки, формы, анимации.</p><p><strong>Зарплата:</strong> 70 000 – 250 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-web"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-analyst">
+    <div class="container">
+      <h2 class="section-title">Курс «Аналитик данных»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="analyst">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="analyst">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-analyst" style="display:none;"><h3>Кто это</h3><p>Превращает цифры в решения на основе данных.</p><p><strong>Зарплата:</strong> 60 000 – 220 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-analyst"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-fullstack">
+    <div class="container">
+      <h2 class="section-title">Курс «Fullstack-разработчик»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="fullstack">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="fullstack">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-fullstack" style="display:none;"><h3>Кто это</h3><p>Умеет и фронтенд, и бэкенд.</p><p><strong>Зарплата:</strong> 80 000 – 280 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-fullstack"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-backend">
+    <div class="container">
+      <h2 class="section-title">Курс «Backend-разработчик»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="backend">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="backend">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-backend" style="display:none;"><h3>Кто это</h3><p>Пишет серверную логику, работает с базами и API.</p><p><strong>Зарплата:</strong> 80 000 – 300 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-backend"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-devops">
+    <div class="container">
+      <h2 class="section-title">Курс «DevOps-инженер»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="devops">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="devops">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-devops" style="display:none;"><h3>Кто это</h3><p>Автоматизирует сборку, тесты и деплой.</p><p><strong>Зарплата:</strong> 100 000 – 350 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-devops"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-mobile">
+    <div class="container">
+      <h2 class="section-title">Курс «Мобильный разработчик»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="mobile">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="mobile">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-mobile" style="display:none;"><h3>Кто это</h3><p>Создаёт приложения для Android и iOS.</p><p><strong>Зарплата:</strong> 90 000 – 300 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-mobile"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-datascience">
+    <div class="container">
+      <h2 class="section-title">Курс «Data Scientist»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="datascience">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="datascience">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-datascience" style="display:none;"><h3>Кто это</h3><p>Строит модели машинного обучения.</p><p><strong>Зарплата:</strong> 100 000 – 400 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-datascience"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-python">
+    <div class="container">
+      <h2 class="section-title">Курс «Python-разработчик»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="python">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="python">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-python" style="display:none;"><h3>Кто это</h3><p>Пишет на универсальном языке.</p><p><strong>Зарплата:</strong> 70 000 – 250 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-python"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-gamedev">
+    <div class="container">
+      <h2 class="section-title">Курс «GameDev»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="gamedev">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="gamedev">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-gamedev" style="display:none;"><h3>Кто это</h3><p>Создаёт игры на Unity.</p><p><strong>Зарплата:</strong> 60 000 – 250 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-gamedev"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-uxui">
+    <div class="container">
+      <h2 class="section-title">Курс «UX/UI-дизайнер»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="uxui">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="uxui">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-uxui" style="display:none;"><h3>Кто это</h3><p>Делает удобные интерфейсы.</p><p><strong>Зарплата:</strong> 60 000 – 220 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-uxui"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-1c">
+    <div class="container">
+      <h2 class="section-title">Курс «1С-программист»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="1c">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="1c">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-1c" style="display:none;"><h3>Кто это</h3><p>Автоматизирует бизнес.</p><p><strong>Зарплата:</strong> 60 000 – 200 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-1c"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-autotests">
+    <div class="container">
+      <h2 class="section-title">Курс «Инженер по автотестам»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="autotests">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="autotests">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-autotests" style="display:none;"><h3>Кто это</h3><p>Пишет код для проверки сайта.</p><p><strong>Зарплата:</strong> 80 000 – 250 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-autotests"></div>
+    </div>
+  </section>
+
+  <section class="course" id="course-pm">
+    <div class="container">
+      <h2 class="section-title">Курс «Продуктовый менеджер»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="pm">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="pm">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-pm" style="display:none;"><h3>Кто это</h3><p>Ведёт продукт к результату.</p><p><strong>Зарплата:</strong> 80 000 – 300 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-pm"></div>
+    </div>
+  </section>
+
+  <section class="course course--alt" id="course-techwriter">
+    <div class="container">
+      <h2 class="section-title">Курс «Технический писатель»</h2>
+      <div class="course-actions">
+        <button class="btn btn--accent" data-start="techwriter">Начать курс</button>
+        <button class="btn btn--ghost" data-profession="techwriter">О профессии</button>
+      </div>
+      <div class="profession-info" id="profession-techwriter" style="display:none;"><h3>Кто это</h3><p>Пишет документацию.</p><p><strong>Зарплата:</strong> 60 000 – 180 000 ₽.</p></div>
+      <div class="lessons-wrap" id="lessons-techwriter"></div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="section-title">Частые вопросы</h2>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Это точно бесплатно?</summary><p>Да, все курсы и уроки доступны без оплаты.</p></details>
+        <details class="faq-item"><summary>Нужна ли регистрация?</summary><p>Пока нет. Все уроки открыты. Вход через Google появится позже.</p></details>
+        <details class="faq-item"><summary>Сколько времени займёт курс?</summary><p>Каждый урок — 5–10 минут. Весь курс можно пройти за выходные.</p></details>
+        <details class="faq-item"><summary>Кто автор курсов?</summary><p>Курсы собраны как открытая база знаний для начинающих.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">Code<span>Start</span></span>
+      <p>2026. Бесплатные курсы по IT.</p>
+    </div>
+  </footer>
+
+  <script src="lessons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
